@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="@color/colorLightBackground"
+    tools:context=".AboutActivity">
+
+    <Button
+        android:id="@+id/buttonBack"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="← Back to Calculator"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:backgroundTint="@color/colorAccent"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="16dp"
+        android:layout_marginTop="16dp"/>
+
+    <ImageView
+        android:id="@+id/img_app_icon"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/app_logo_gold"
+        android:contentDescription="Vehicle Loan Calculator Logo" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Vehicle Loan Payment Estimator"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/black_text"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Developer Information"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:textColor="@color/colorDarkAccent"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tv_author_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Name: MUHAMMAD IRFAN ZUHAIDI BIN FAKHRI"
+        android:textColor="@color/black_text"/>
+
+    <TextView
+        android:id="@+id/tv_author_matric"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Matric No: 2023870532"
+        android:textColor="@color/black_text"/>
+
+    <TextView
+        android:id="@+id/tv_author_course"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Course: ICT602 Mobile Technology"
+        android:textColor="@color/black_text"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Source Code Repository"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:textColor="@color/colorDarkAccent"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/textViewGitHub"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:autoLink="web"
+        android:paddingTop="4dp"
+        android:text="https://github.com/ipangggggg/ICT602-Vehicle-Loan-Calculator-App"
+        android:textColorLink="@color/colorAccent"
+        android:layout_marginBottom="60dp"/>
+
+    <TextView
+        android:id="@+id/tv_copyright"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Copyright © 2025 MUHAMMAD IRFAN ZUHAIDI BIN FAKHRI. All Rights Reserved."
+        android:textSize="12sp"
+        android:textColor="@color/black_text"/>
+
+</LinearLayout>
